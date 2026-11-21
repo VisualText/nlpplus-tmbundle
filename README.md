@@ -1,5 +1,7 @@
 # NLP++ TextMate Grammars
 
+[![PyPI: NLPPlus](https://img.shields.io/pypi/v/NLPPlus?label=PyPI%20NLPPlus&logo=pypi&logoColor=white)](https://pypi.org/project/NLPPlus/) [![npm: nlpplus](https://img.shields.io/npm/v/nlpplus?label=npm%20nlpplus&logo=npm)](https://www.npmjs.com/package/nlpplus)
+
 TextMate grammars for **NLP++**, the programming language built for natural language
 processing, and for the supporting VisualText file formats.
 
