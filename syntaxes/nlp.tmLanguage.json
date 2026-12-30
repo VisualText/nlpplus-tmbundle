@@ -77,7 +77,44 @@
                     "include": "#string"
                 },
                 {
+                    "include": "#dot-variable"
+                },
+                {
                     "include": "#literal"
+                }
+            ]
+        },
+        "dot-variable": {
+            "comment": "Dot notation: L.con, N2.pos, N2.$text, L.\"from value\" (the string rule colors the quoted name), and N2 alone. Only N and X take a number.",
+            "patterns": [
+                {
+                    "match": "(?<![\\w.$\\\\])([GSL]|[NX][0-9]*)(\\.)([A-Za-z_$][\\w$]*)",
+                    "captures": {
+                        "1": {
+                            "name": "entity.name.function.letter.nlp"
+                        },
+                        "2": {
+                            "name": "punctuation.accessor.nlp"
+                        },
+                        "3": {
+                            "name": "variable.other.property.nlp"
+                        }
+                    }
+                },
+                {
+                    "match": "(?<![\\w.$\\\\])([GSL]|[NX][0-9]*)(\\.)(?=\")",
+                    "captures": {
+                        "1": {
+                            "name": "entity.name.function.letter.nlp"
+                        },
+                        "2": {
+                            "name": "punctuation.accessor.nlp"
+                        }
+                    }
+                },
+                {
+                    "match": "(?<![\\w.$\\\\])[NX][0-9]+\\b(?!\\s*\\()",
+                    "name": "entity.name.function.letter.nlp"
                 }
             ]
         },
