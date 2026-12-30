@@ -19,7 +19,7 @@
         },
         {
             "name": "keyword.other.nlp",
-            "match": "\\b(?i:(cap|cout|else|gp|group|if|inc|return|while))\\b"
+            "match": "\\b(?i:(break|cap|continue|cout|else|for|gp|group|if|inc|return|while))\\b"
         },
         {
             "include": "#operators"
